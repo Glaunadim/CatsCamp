@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: #fff6e5;;
+}
+.hero{
+    background: #fff6e5;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-img{
+    width: 100%;
+
+    max-width: 700px;
+        margin: auto;
+  display: block;
+}
+
+.hero-title{
+
+    color: rgb(0, 0, 0);
+
+    font-size: 60px;
+
+    font-family: "Playfair Display", serif;
+
+    margin-bottom: 20px;
+}
+
+.hero p{
+
+    color: rgb(0, 0, 0);
+
+    font-size: 22px;
+
+    margin-bottom: 30px;
+}
+.nav-link{
+    font-size: 19px;
+    font-family: "source sans 3", serif;
+    font-weight: 500;
+}
+.navbar-nav{
+    margin-left:300px;
+    
+}
+.navbar{
+    height: 60px;
+    padding: 0;
+    border-bottom: 0.5px solid #a0a0a0;
+}
+.navbar-brand{
+    margin-left: 40px;
+}
+.navbar-nav{
+    margin-right: 40px;
+}
+.btn-danger{
+
+    background-color: #000000;
+    border-radius: 0;
+    border-color: #000000;
+
+}
+
+.cat-section{
+
+    padding: 8px 40px;
+    background-color: #fff6e5;
+
+}
+
+
+.cat-card{
+    border:solid 0.5px #d6d6d6;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.card-img-top{
+    height: 200px;
+    width: 100%;
+    object-fit: contain;
+    border-bottom: 0.5px solid #c9c6c6;
+}
+
+/*Libre Baskerville*/ 
+.card-title{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: "Libre Baskerville ", serif;
+    color: #030303;
+    margin-bottom: 5px;
+}
+
+
+.card-text{
+    color: #555;
+    margin-bottom: 5px;
+    line-height: 1.2;
+    font-family: "Libre Baskerville ", serif;
+
+}
+.adopt-btn{
+
+    color: #000000;
+    border: 1px solid #b5b3b3;
+    border-radius: 11px;
+}
+.rescue-btn{
+    color: #000000;
+    border: 1px solid #b5b3b3;
+    border-radius: 1px;
+}
+.cat-section h2{
+    font-family: "Dancing Script", cursive;
+    font-size: 45px;
+    font-weight: 700;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+
+form {
+    width: 100%;
+    max-width: 500px;
+    background-color: #fff6e5;;
+    border-radius: 10px;
+}
+
+.btn-submit {
+    background-color: #000000;
+    border-color: #000000;
+    color: #ffffff;
+}
+#outputMessage {
+    text-align: center;
+    margin-top: 15px;
+    font-family:Arial, Helvetica, sans-serif
+    font-weight: 300;
+    font-size:25px;
+    color: green;
+}
+.adopt-form{
+    
+        width: 500px;
+        margin: 50px auto;
+    }
+    .auth-page{
+        min-height: calc(100vh - 60px); /* navbar height বাদ দিয়ে */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #fff6e5;
+    }
